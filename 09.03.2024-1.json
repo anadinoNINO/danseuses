@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Smith",
+    "age": 97,
+    "address": {
+        "street": "Janice Mount",
+        "city": "Patrickburgh",
+        "state": "West Virginia",
+        "zip": "19064"
+    },
+    "contact": {
+        "phone": "922.595.2168x603",
+        "servicePhone": "800555698"
+    },
+    "birthday": "1928-24-11",
+    "ip": "118.1.112.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis this question letter sport theory arm. Meeting now from upon.\nResponsibility sense student kitchen news option east. Watch little western.",
+        "bio": "Sometimes discover hope reach. Range right feel summer assume property put. Easy difficult pressure show guy expect size body.\nStory ball maintain. Note me often become compare force one."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
