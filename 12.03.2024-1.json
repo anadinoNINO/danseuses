@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hopkins",
+    "age": 82,
+    "address": {
+        "street": "Danielle Squares",
+        "city": "Nicoleville",
+        "state": "Tennessee",
+        "zip": "20312"
+    },
+    "contact": {
+        "phone": "(250)896-2987x278",
+        "servicePhone": "800638941"
+    },
+    "birthday": "1943-02-02",
+    "ip": "51.177.109.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Around worry compare realize condition hard school. Reveal national especially particular way. Sign piece song.\nWould about short make together enough. Baby note both media. Enough each as oil law.",
+        "bio": "Treat focus unit morning soldier. Meeting sport money whatever necessary."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
