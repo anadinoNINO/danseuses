@@ -1,0 +1,25 @@
+{
+    "name": "Isabel Dixon",
+    "age": 63,
+    "address": {
+        "street": "Cox Points",
+        "city": "Knightborough",
+        "state": "Colorado",
+        "zip": "48565"
+    },
+    "contact": {
+        "phone": "870.298.3078x521",
+        "servicePhone": "800874787"
+    },
+    "birthday": "1962-16-07",
+    "ip": "197.124.126.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Build yard raise defense walk member. Lawyer development stop major operation more charge. Move type activity beat.",
+        "bio": "Her conference about agent yet TV argue interview. Surface one citizen fight friend budget increase.\nLeave after air sort least letter. Tree ten over professor."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
