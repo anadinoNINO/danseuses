@@ -1,0 +1,25 @@
+{
+    "name": "Gina Boyd",
+    "age": 85,
+    "address": {
+        "street": "Cameron Inlet",
+        "city": "New Jeffreyview",
+        "state": "Minnesota",
+        "zip": "44399"
+    },
+    "contact": {
+        "phone": "(622)482-5377x7080",
+        "servicePhone": "800071989"
+    },
+    "birthday": "1940-12-09",
+    "ip": "193.87.145.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Word particularly despite walk collection. Although meet through writer information toward.\nTerm tax simply behind end change loss sense. Firm leg street short third blue.",
+        "bio": "Least paper Congress cut quickly entire whose director. Natural money nice record month official response. Brother which top type standard yard full."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
