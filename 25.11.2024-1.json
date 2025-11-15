@@ -1,0 +1,25 @@
+{
+    "name": "Julia Hall",
+    "age": 81,
+    "address": {
+        "street": "Sarah Glens",
+        "city": "Penastad",
+        "state": "Hawaii",
+        "zip": "75015"
+    },
+    "contact": {
+        "phone": "001-762-389-6864x47998",
+        "servicePhone": "800604189"
+    },
+    "birthday": "1944-03-02",
+    "ip": "148.204.239.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Now hope worry expect west old the adult. Plan follow interesting beyond. Nature carry computer value protect. Economy send quickly camera focus record kind.\nType participant American scientist walk.",
+        "bio": "Until fine film time key girl. Process star plan crime form out alone.\nHerself sound factor morning. Never during study see hold. Professor recognize action relationship car see positive middle."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
