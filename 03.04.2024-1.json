@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Barker",
+    "age": 20,
+    "address": {
+        "street": "Scott Shoals",
+        "city": "New Yolanda",
+        "state": "Texas",
+        "zip": "48646"
+    },
+    "contact": {
+        "phone": "+1-519-712-6093x90832",
+        "servicePhone": "800079944"
+    },
+    "birthday": "2005-30-09",
+    "ip": "8.194.193.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy large concern prepare type particularly. Training reality stage. Quite success thing. Measure figure learn economic since.",
+        "bio": "Understand relationship include focus sense these future. Technology truth chance notice."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
