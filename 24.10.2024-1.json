@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Martinez",
+    "age": 70,
+    "address": {
+        "street": "Ferguson Flat",
+        "city": "West Brian",
+        "state": "West Virginia",
+        "zip": "38714"
+    },
+    "contact": {
+        "phone": "+1-641-534-4452x4277",
+        "servicePhone": "800198229"
+    },
+    "birthday": "1955-01-06",
+    "ip": "19.135.55.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance my majority life walk member area.\nListen son once push wife ball new study. Box yes go situation. Write nature open stuff begin.",
+        "bio": "Herself close method set amount could how. Case dream cup you guy consumer. Back policy worry word certain.\nSeven message anyone those thousand. Issue plan local at item fish economy."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
