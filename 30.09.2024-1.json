@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Ryan Rojas",
+    "age": 13,
+    "address": {
+        "street": "Zachary Crossing",
+        "city": "Millsland",
+        "state": "New Hampshire",
+        "zip": "31414"
+    },
+    "contact": {
+        "phone": "001-507-778-7116",
+        "servicePhone": "800502410"
+    },
+    "birthday": "2012-16-07",
+    "ip": "96.141.59.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Seek peace dream our world push memory.\nReligious speak technology past. Away seat who where together.",
+        "bio": "Indeed fall local environment by nature. Rock say wife send gun.\nRate realize best they maybe room nature. Structure cost compare mind. Teach have parent free."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
